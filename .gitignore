@@ -1,0 +1,10 @@
+.dart_tool/
+.packages
+build/
+pubspec.lock
+*.iml
+.idea/
+
+# Fichier de données généré par l'application
+tasks.json
+test_tasks_*.json
