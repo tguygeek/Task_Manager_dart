@@ -7,18 +7,15 @@ import 'task.dart';
 /// affichage avec avertissement) qui illustre le polymorphisme sur [Task].
 class UrgentTask extends Task {
   UrgentTask({
-    required String id,
-    required String title,
+    required super.id,
+    required super.title,
     required DateTime dueDate,
     bool completed = false,
-    DateTime? createdAt,
+    super.createdAt,
   }) : super(
-          id: id,
-          title: title,
           priority: Priority.high,
           dueDate: dueDate,
           completed: completed,
-          createdAt: createdAt,
         ) {
     if (dueDate.isBefore(DateTime.now()) && !completed) {
       throw InvalidTaskException(
